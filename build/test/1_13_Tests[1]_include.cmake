@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Алиска/Desktop/oop13/LAB13/build/test/1_13_Tests[1]_tests.cmake")
+  include("C:/Users/Алиска/Desktop/oop13/LAB13/build/test/1_13_Tests[1]_tests.cmake")
+else()
+  add_test(1_13_Tests_NOT_BUILT 1_13_Tests_NOT_BUILT)
+endif()
